@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>노지현 포트폴리오</title>
+
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eceae6,#161616);--ink:light-dark(#222,#eee);--mut:light-dark(#666,#aaa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+header{max-width:1280px;margin:0 auto;padding:28px 16px 18px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:8px}
+h1{margin:0;font-size:22px}header p{margin:0;color:var(--mut)}
+main{max-width:1280px;margin:0 auto;padding:0 16px 48px;display:grid;gap:16px}
+img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 4px 20px rgba(0,0,0,.15);background:#fff}
+.s{position:relative}.s a.h{position:absolute;display:block;border-radius:8px;outline:2px solid transparent;transition:outline-color .2s,background .2s}
+.s a.h:hover,.s a.h:focus-visible{outline-color:#2f6fd6;background:rgba(47,111,214,.12)}
+.dl{max-width:1280px;margin:0 auto;padding:8px 16px 64px;text-align:center}
+.dl a{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;min-height:48px;border-radius:999px;background:#1e40cf;color:#fff;font-weight:700;font-size:16px;text-decoration:none}
+.dl a:hover{background:#1832a6}.dl p{margin:10px 0 0;color:var(--mut);font-size:13px}
+</style></head><body>
+<header><h1>노지현 · 프로모션 마케터 포트폴리오</h1><p>010-2993-4872 · nosy0812@gmail.com</p></header>
+<main id="m"></main>
+<div class="dl"><a href="portfolio.pdf">포트폴리오 PDF 다운로드 ↓</a><p>PDF가 새 창에서 열리면 저장 버튼을 눌러 주세요.</p></div>
+<script>{
+const L={6:[[1461,923,218,43,'https://rohjihyeon.github.io/rohtpolio_1/','3주년 이벤트 페이지 보기']],10:[[168,958,218,43,'https://rohjihyeon.github.io/rohtpolio_3','바로룰렛 페이지 보기']],11:[[1117,950,218,43,'https://rohjihyeon.github.io/rohtpolio_2/','미션 스탬프 페이지 보기']],15:[[180,490,260,48,'https://www.pillens.ai/ko','필렌즈 서비스 소개 페이지'],[180,582,230,48,'https://play.google.com/store/apps/details?id=ai.pillens&hl=ko','필렌즈 앱스토어']]};
+const p=(v,t)=>(v/t*100).toFixed(3)+'%';
+document.getElementById('m').innerHTML=Array.from({length:21},(_,i)=>{const n=String(i+1).padStart(2,'0');
+const hs=(L[i+1]||[]).map(([x,y,w,h,u,t])=>`<a class="h" href="${u}" target="_blank" rel="noopener" title="${t}" aria-label="${t}" style="left:${p(x-6,1920)};top:${p(y-6,1080)};width:${p(w+12,1920)};height:${p(h+12,1080)}"></a>`).join('');
+return `<div class="s"><img src="${n}.jpg" alt="포트폴리오 ${i+1}쪽" width="1920" height="1080"${i>1?' loading="lazy"':''}>${hs}</div>`}).join('')}</script>
+</body></html>
